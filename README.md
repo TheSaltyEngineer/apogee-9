@@ -4,6 +4,8 @@
 
 It features a 3-piece modular dovetail boom that fits standard desktop 3D printers, direct `50 Ω` coax feed (no gamma or hairpin match required), an ergonomic center-of-gravity pistol grip, and an integrated `1/4"-20` tripod mount.
 
+> **[Launch Interactive 3D Viewer](https://thesaltyengineer.github.io/apogee-9/)** — Inspect the native `.sc` assembly directly in your browser (orbit, 17-body tree, exploded view, wireframe, X-ray, and dimensions) with zero `.stl` duplicates.
+
 <p align="center">
   <img src="plots/apogee9_render.png" alt="Apogee-9 915 MHz Yagi CAD Render" width="780"/>
 </p>
@@ -29,13 +31,16 @@ Tested on a calibrated NanoVNA-H 4 (`900–945 MHz` 1-port SOL cal, `1000 Hz` IF
 
 ---
 
-## CAD Model & Files
+## Parts Catalog
 
-| File | Description |
-|---|---|
-| [`models/apogee_9.sc`](models/apogee_9.sc) | Native SolidCraft (`.sc`) parametric 3D assembly (3-piece boom, crush-rib pins, pistol grip, and element layout) |
-| [`vna_data/apogee9_900_945MHz_cal.s1p`](vna_data/apogee9_900_945MHz_cal.s1p) | Calibrated in-band Touchstone S11 sweep (`900–945 MHz`, 401 pts) |
-| [`vna_data/apogee9_750_1150MHz_wideband.s1p`](vna_data/apogee9_750_1150MHz_wideband.s1p) | Wideband Touchstone S11 sweep (`750–1150 MHz`, 401 pts) |
+| Part | SolidCraft File | Description | Interactive 3D |
+|---|---|---|---|
+| **Apogee-9 Full Assembly** | [`models/apogee_9.sc`](models/apogee_9.sc) | Complete 17-body parametric Yagi assembly (3-piece boom, crush-rib pins, pistol grip, 1/4"-20 bolt, and all 9 elements) | [View in 3D](https://thesaltyengineer.github.io/apogee-9/?model=apogee_9) |
+
+### Opening & Editing
+1. Download or launch **[SolidCraft](https://solidcraft.io)** (macOS, Windows, Linux, or Web).
+2. Open [`models/apogee_9.sc`](models/apogee_9.sc) to inspect or modify sketches, tolerances, or element dimensions.
+3. Export individual bodies directly to `.3mf` or `.stl` from SolidCraft when you're ready to slice and print.
 
 ---
 
